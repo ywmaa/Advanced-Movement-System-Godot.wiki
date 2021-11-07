@@ -12,7 +12,9 @@ Gait System : Walk,Run,Sprint
 
 View Mode System : First Person, Third Person
 
-Smooth Rotation System :
+### Smooth Rotation System :
+
+Velocity Direction 
 
 ## Not Working Features :
 
