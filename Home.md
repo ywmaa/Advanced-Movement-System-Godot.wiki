@@ -6,11 +6,23 @@ You may use it in any other camera type like RTS, but you will need to tweak it 
 
 ## Current Features :
 
-Stance System : Stand,Crouch
+### Stance System : 
+Stand
 
-Gait System : Walk,Run,Sprint
+Crouch
 
-View Mode System : First Person, Third Person
+### Gait System : 
+Walk
+
+Run
+
+Sprint
+
+### View Mode System : 
+
+First Person
+
+Third Person
 
 ### Smooth Rotation System :
 
