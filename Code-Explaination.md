@@ -1,7 +1,6 @@
 # GD Script Files
 
-### "CharacterMovement_Base.gd" : The Movement System is Written here,
-### so the movement could be used in player or AI by triggering some functions
+### "CharacterMovement_Base.gd" : The Movement System is Written here, so the movement could be used in player or AI by triggering some functions
 
 ### "PlayerGameplay.gd" : here it calls the functions that causes the player to move as an example for how the system should work  
 
