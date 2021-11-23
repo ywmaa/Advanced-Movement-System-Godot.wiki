@@ -48,6 +48,10 @@ Third Person
 
 Velocity Direction 
 
+### IK System :
+
+Look At Target
+
 ## Not Working Features :
 
 No Animations (A Standing Mesh Applied Currently Until I Animate The Character)
