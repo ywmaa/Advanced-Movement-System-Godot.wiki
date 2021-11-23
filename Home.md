@@ -72,4 +72,3 @@ Aiming, Looking Direction Rotation Not Working Probably
 
 ### Swimming System
 
-# More Documentation will be added when the system is mature (probably in alpha stage)
