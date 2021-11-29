@@ -48,6 +48,12 @@ Third Person
 
 Velocity Direction 
 
+Looking Direction 
+
+InAir Rotation
+
+Aim Rotation
+
 ### IK System :
 
 Look At Target
@@ -55,8 +61,6 @@ Look At Target
 ## Not Working Features :
 
 No Animations (A Standing Mesh Applied Currently Until I Animate The Character)
-
-Aiming, Looking Direction Rotation Not Working Probably
 
 (To Track the In-Progress Features Go to [Projects Tab](https://github.com/ywmaa/Advanced-Movement-System-Godot/projects))
 
