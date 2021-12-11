@@ -24,6 +24,8 @@ You may use it in any other camera type like RTS, but you will need to tweak it 
 
 (F) Interaction
 
+(L) Interaction
+
 ## Current Features :
 
 ### Stance System : 
@@ -64,7 +66,7 @@ just a simple template (temp)
 
 ## Not Working Features :
 
-No Animations (A Standing Mesh Applied Currently Until I Animate The Character)
+Some Animations not working
 
 (To Track the In-Progress Features Go to [Projects Tab](https://github.com/ywmaa/Advanced-Movement-System-Godot/projects))
 
