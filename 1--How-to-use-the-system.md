@@ -90,8 +90,6 @@ most of them are using the `@export`
 
 `@export var IsFlying := false`
 `@export var gravity := 9.8`
-`var air_time := 0.0`
-`const BONUS_GRAVITY := 2.0`
 
 
 
