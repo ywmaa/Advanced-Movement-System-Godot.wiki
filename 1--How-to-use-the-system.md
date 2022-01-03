@@ -46,16 +46,16 @@ and not the actual value that is based on the real movement and speed,
 for example the Player Pressed Move Forward but the character is stopped by a wall
 
 
-the var InputSpeed will = 1.0
-while the var ActualSpeed will = 0.0
+the var InputSpeed.length() will = 1.0
+while the var ActualSpeed.length() will = 0.0
 
 `var ActualAcceleration :Vector3`
 `var InputAcceleration :Vector3`
 
 `var vertical_velocity := 0.0 `
 
-`var InputSpeed := 0.0`
-`var ActualSpeed := 0.0`
+`var InputSpeed : Vector3`
+`var ActualSpeed : Vector3`
 
 `var IsMoving := false`
 `var InputIsMoving := false`
@@ -65,6 +65,7 @@ while the var ActualSpeed will = 0.0
 `var AimRate_H :float`
 
 
+`var Deacceleration := 10.0`
 `var CurrentMovementData = {`
 
         Walk_Speed = 1.75,
@@ -106,36 +107,19 @@ most of them are using the `@export`
 `@export var crouch_switch_speed := 5.0 `
 
 
-
-`@export var DesiredRotationMode = Global.RotationMode` (VelocityDirection , LookingDirection , Aiming)
-
-
-
-`@export var DesiredGait = Global.Gait` (Walking , Running , Sprinting)
-
-
-
-`@export var DesiredStance = Global.Stance ` (Standing , Crouching)
-
-
-
-`@export var DesiredOverlayState = Global.OverlayState` (Default , Rifle , Pistol)
-
-
-## The Actual Movement Status :
-you could override the "Desired" Variables with these for example you don't want the player to be able to run in specific area
+## The Movement Status :
 
  
-`var RotationMode = Global.RotationMode.LookingDirection `
+`@export var RotationMode = Global.RotationMode ` (VelocityDirection , LookingDirection , Aiming)
 
 
 
-`var Gait = Global.Gait.Walking `
+`@export var Gait = Global.Gait ` (Walking , Running , Sprinting)
 
 
 
-`var Stance = Global.Stance.Standing`
+`@export var Stance = Global.Stance` (Standing , Crouching)
 
 
 
-`var OverlayState = Global.OverlayState.Default`
+`@export var OverlayState = Global.OverlayState` (Default , Rifle , Pistol)
