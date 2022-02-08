@@ -54,8 +54,8 @@ while the var ActualSpeed.length() will = 0.0
 
 `var vertical_velocity := 0.0 `
 
-`var InputSpeed : Vector3`
-`var ActualSpeed : Vector3`
+`var InputVelocity : Vector3`
+`var ActualVelocity : Vector3`
 
 `var IsMoving := false`
 `var InputIsMoving := false`
