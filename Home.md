@@ -50,7 +50,7 @@ Third Person
 
 Velocity Direction 
 
-Looking Direction 
+Looking Direction (With a Rotate in place)
 
 InAir Rotation
 
