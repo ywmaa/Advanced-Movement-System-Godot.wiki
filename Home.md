@@ -8,8 +8,9 @@ You may use it in any other camera type like RTS, but you will need to tweak it 
 
 (W,A,S,D) Move In The Four Directions
 
-(Shift) Sprint
+(Shift) Run
 
+(Shift) Sprint (Press Shift Again before the character returns to walking (0.4 second))
 
 (C) Long Press : Switch First/Third Person View
 
@@ -19,8 +20,6 @@ You may use it in any other camera type like RTS, but you will need to tweak it 
 (Space) Jump
 
 (CTRL) Crouch/UnCrouch
-
-(Q) Run (Temporarily)
 
 (F) Interaction
 
