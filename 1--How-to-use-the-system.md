@@ -16,7 +16,7 @@
 
 ## "CharacterMovement_Base.gd" main functions : 
 
-`AddMovementInput(direction: Vector3, Speed: float , Acceleration: float)`
+`add_movement_input(direction: Vector3, Speed: float , Acceleration: float)`
 
 it makes the character move and calculates all the stuff like : 
 InputSpeed,
@@ -31,7 +31,7 @@ obvious, it makes the character jump :)
 
 
 
-`IKLookAt(position: Vector3)`
+`ik_look_at(position: Vector3)`
 makes the character look at a target 
 
 
@@ -46,8 +46,8 @@ and not the actual value that is based on the real movement and speed,
 for example the Player Pressed Move Forward but the character is stopped by a wall
 
 
-the var InputSpeed.length() will = 1.0
-while the var ActualSpeed.length() will = 0.0
+the value InputSpeed.length() will = 1.0
+while the value ActualSpeed.length() will = 0.0
 
 `var ActualAcceleration :Vector3`
 `var InputAcceleration :Vector3`
@@ -65,22 +65,24 @@ while the var ActualSpeed.length() will = 0.0
 `var AimRate_H :float`
 
 
-`var Deacceleration := 10.0`
-`var CurrentMovementData = {`
+`var deacceleration := 10.0`
+```
+var current_movement_data = {
 
-        Walk_Speed = 1.75,
-	Run_Speed = 3.75,
-	Sprint_Speed = 6.5,
+        walk_speed = 1.75,
+	run_speed = 3.75,
+	sprint_speed = 6.5,
 
-	Walk_Acceleration = 20.0,
-	Run_Acceleration = 20.0,
-	Sprint_Acceleration = 7.5,
+	walk_acceleration = 20.0,
+	run_acceleration = 20.0,
+	sprint_acceleration = 7.5,
 
-	idle_Rotation_Rate = 0.5,
-	Walk_Rotation_Rate = 4.0,
-	Run_Rotation_Rate = 5.0,
-	Sprint_Rotation_Rate = 20.0,
-`}`
+	idle_rotation_rate = 0.5,
+	walk_rotation_rate = 4.0,
+	run_rotation_rate = 5.0,
+	sprint_rotation_rate = 20.0,
+}
+```
 
  ## Movement Variables : 
 when you change them they update the character status like is it crouching / running , etc
@@ -89,7 +91,7 @@ most of them are using the `@export`
 
 
 
-`@export var IsFlying := false`
+`@export var is_flying := false`
 `@export var gravity := 9.8`
 
 
@@ -110,16 +112,16 @@ most of them are using the `@export`
 ## The Movement Status :
 
  
-`@export var RotationMode = Global.RotationMode ` (VelocityDirection , LookingDirection , Aiming)
+`@export var rotation_mode = Global.rotation_mode ` (velocity_direction , looking_direction , aiming)
 
 
 
-`@export var Gait = Global.Gait ` (Walking , Running , Sprinting)
+`@export var gait = Global.gait ` (walking , running , sprinting)
 
 
 
-`@export var Stance = Global.Stance` (Standing , Crouching)
+`@export var stance = Global.stance` (standing , crouching)
 
 
 
-`@export var OverlayState = Global.OverlayState` (Default , Rifle , Pistol)
+`@export var overlay_state = Global.v` (default , rifle , pistol)
