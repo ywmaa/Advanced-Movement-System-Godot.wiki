@@ -19,11 +19,12 @@
 `add_movement_input(direction: Vector3, Speed: float , Acceleration: float)`
 
 it makes the character move and calculates all the stuff like : 
-InputSpeed,
-InputIsMoving,
-InputAcceleration,
-ActualAcceleration,
-ActualSpeed
+input_velocity,
+actual_velocity,
+input_is_moving,
+is_moving,
+input_acceleration,
+actual_acceleration,
 
 
 `jump()`
@@ -46,23 +47,23 @@ and not the actual value that is based on the real movement and speed,
 for example the Player Pressed Move Forward but the character is stopped by a wall
 
 
-the value InputSpeed.length() will = 1.0
-while the value ActualSpeed.length() will = 0.0
+the value input_velocity.length() will = 1.0
+while the value actual_velocity.length() will = 0.0
 
-`var ActualAcceleration :Vector3`
-`var InputAcceleration :Vector3`
+`var actual_acceleration :Vector3`
+`var input_acceleration :Vector3`
 
 `var vertical_velocity := 0.0 `
 
-`var InputVelocity : Vector3`
-`var ActualVelocity : Vector3`
+`var input_velocity : Vector3`
+`var actual_velocity : Vector3`
 
-`var IsMoving := false`
-`var InputIsMoving := false`
+`var is_moving := false`
+`var input_is_moving := false`
 
 `var head_bonked := false`
 
-`var AimRate_H :float`
+`var aim_rate_h :float`
 
 
 `var deacceleration := 10.0`
