@@ -69,8 +69,6 @@ just a simple template (temp)
 
 ### Mantle System
 
-### Better Performance with C#
-
 ### Flying System
 
 ### Swimming System
