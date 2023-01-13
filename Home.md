@@ -1,5 +1,5 @@
 # Welcome to the Advanced-Movement-System-Godot wiki!
-The Project is made using [Godot](https://github.com/godotengine/godot) 4 (pre-alpha)
+The Project is made using [Godot](https://github.com/godotengine/godot) 4
 
 # This project is a template for creating advanced Third/First Person movement in [GODOT](https://github.com/godotengine/godot)
 You may use it in any other camera type like RTS, but you will need to tweak it yourself.
@@ -23,7 +23,7 @@ You may use it in any other camera type like RTS, but you will need to tweak it 
 
 (F) Interaction
 
-(L) Interaction
+(L) Light Switch
 
 ## Current Features :
 
@@ -65,19 +65,14 @@ just a simple template (temp)
 
 ### Multiplayer Ready
 
-## Not Working Features :
-
-Some Animations not working
-
-(To Track the In-Progress Features Go to [Projects Tab](https://github.com/ywmaa/Advanced-Movement-System-Godot/projects))
-
-
 ## Future Features :
+
 ### Mantle System
 
-### Better Performance with C++
+### Better Performance with C#
 
 ### Flying System
 
 ### Swimming System
 
+(To Track the In-Progress Features Go to [Projects Tab](https://github.com/ywmaa/Advanced-Movement-System-Godot/projects))
